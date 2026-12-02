@@ -35,4 +35,4 @@ Potential built-up expansion appears in scattered clusters, including northern a
 
 ## Limitations
 
-These are model/threshold detections, not confirmed physical changes. Possible errors include seasonal differences, cloud/shadow residuals, misclassification of bare surfaces as built-up land, mixed 10 m pixels and sensitivity to thresholds. The vegetation signal cannot specifically identify olive-grove removal; built-probability change does not alone confirm construction or demolition. The map is descriptive and does not establish causes or causal relationships between classes. No independent accuracy assessment or ground verification was done.
+These are model/threshold detections, not confirmed physical changes. Possible errors include seasonal differences, cloud/shadow residuals, misclassification of bare surfaces as built-up land, mixed 10 m pixels and sensitivity to thresholds. The vegetation signal cannot specifically identify olive-grove removal; built-probability change does not alone confirm construction or demolition. No independent accuracy assessment or ground verification was done.
