@@ -4,7 +4,7 @@
 
 This part of the repository detects **new and disappeared built-up land** in the Hebron area of interest (AOI, 674 km²) between 2020 and 2026, and checks **reported demolitions** against the imagery. It uses **optical data only** (Sentinel-2, 10 m), processed in Google Earth Engine from a Google Colab notebook.
 
-Notebook: [`code/notebooks/hebron_change_detection_v3.ipynb`](code/notebooks/hebron_change_detection_v3.ipynb)
+Notebook: [`code/notebooks/hebron_change_detection_v3.ipynb`](hebron_change_detection_v3.ipynb)
 
 ---
 
